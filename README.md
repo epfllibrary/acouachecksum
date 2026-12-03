@@ -44,6 +44,8 @@ Note: You need to run pyinstaller on the same system (ie for generating the maco
 The corresponding package will be in the ```dist``` folder.
 Note : the ```build``` folder is a temporary folder used by pyinstaller.
 
+When a GitHub release is published, the workflow ```.github/workflows/build-release.yml``` builds these packages automatically and attaches them to the release: the Windows executable ```acouachecksum.exe``` and the zipped macOS application ```acouachecksum-macos.zip```.
+
 # Bash command equivalent
 
 If there are no Zip files in the dataset, or if you do not want to characterize their content, you can also generate the ```ACOUA_md5.md5``` in console (bash) using this command, but character encoding problems are possible (the output file must be UTF-8) :
